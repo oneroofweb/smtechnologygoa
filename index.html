@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Best Home Appliance Repair Service in GOA. Expert technicians for AC Repair, Refrigerator, Washing Machine, LED TV, Microwave, and Home Theatre. Same day service & warranty.">
+    <meta name="keywords"
+        content="AC repair service, refrigerator repair, washing machine repair, TV repair, microwave repair, home appliance service GOA">
+    <title>Best Home Appliance Repair Service Centre in GOA - 7821862750</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            /* Colors */
+            --primary: #0d6efd;
+            /* Professional Service Blue */
+            --primary-dark: #0a58ca;
+            --secondary: #333333;
+            /* Dark Grey */
+            --light-bg: #f8f9fa;
+            --text-color: #333333;
+            --text-light: #666666;
+            --white: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-color);
+            padding-top: 76px;
+            /* Offset for fixed navbar */
+            overflow-x: hidden;
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: clamp(1.2rem, 4vw, 1.6rem);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: var(--secondary);
+            padding: 10px 15px !important;
+        }
+
+        .nav-link.active,
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .navbar-toggler {
+            border: none;
+            padding: 0;
+            font-size: 1.5rem;
+        }
+
+        .offcanvas-title {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* --- Hero Section --- */
+        .hero-section {
+            min-height: 60vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('./tv-repair-min.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding: 80px 15px;
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            font-weight: 300;
+            margin-bottom: 30px;
+            color: #ddd;
+            letter-spacing: 1px;
+        }
+
+        /* --- Buttons --- */
+        .btn-primary-custom {
+            background-color: var(--primary);
+            color: var(--white);
+            border: 2px solid var(--primary);
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary-custom:hover {
+            background-color: var(--primary-dark);
+            border-color: var(--primary-dark);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-custom {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-outline-custom:hover {
+            background-color: var(--white);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* --- Quick Nav (Horizontal Scroll) --- */
+        .quick-nav-wrapper {
+            background: var(--light-bg);
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 76px;
+            z-index: 990;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 12px 0;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .quick-nav-wrapper::-webkit-scrollbar {
+            display: none;
+        }
+
+        .quick-nav-item {
+            display: inline-block;
+            padding: 8px 20px;
+            color: var(--secondary);
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+            margin: 0 5px;
+            background: var(--white);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eee;
+        }
+
+        .quick-nav-item:hover,
+        .quick-nav-item:focus {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        /* --- Sections General --- */
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--secondary);
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            margin: 10px auto 0;
+        }
+
+        .section-desc {
+            color: var(--text-light);
+            margin-bottom: 30px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- About Section --- */
+        .about-img {
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            min-height: 350px;
+        }
+
+        /* --- Service Sections --- */
+        .service-list-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .service-point {
+            background: var(--white);
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            font-size: 0.9rem;
+            border: 1px solid #f0f0f0;
+            font-weight: 500;
+        }
+
+        .brand-accordion .accordion-button:not(.collapsed) {
+            background-color: rgba(13, 110, 253, 0.1);
+            color: var(--primary);
+            box-shadow: none;
+        }
+
+        .brand-accordion .accordion-button:focus {
+            box-shadow: none;
+        }
+
+        /* --- Why Choose Us --- */
+        .feature-box {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            height: 100%;
+            transition: 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            border-bottom-color: var(--primary);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* --- Gallery --- */
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            height: 250px;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* --- Testimonials --- */
+        .testimonial-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            margin: 15px;
+            border-top: 4px solid var(--primary);
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-bottom: 15px;
+        }
+
+        /* --- Working Hours --- */
+        .hours-card {
+            background: var(--primary);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .hours-card.dark {
+            background: var(--secondary);
+        }
+
+        /* --- Contact --- */
+        .contact-icon-wrapper {
+            width: 70px;
+            height: 70px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 15px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #f1f1f1;
+            padding: 30px 0;
+            color: var(--secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+        }
+
+        /* --- Floating Buttons --- */
+        .float-btn {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 30px;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            text-decoration: none;
+        }
+
+        .float-wa {
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+        }
+
+        .float-call {
+            bottom: 25px;
+            left: 25px;
+            background-color: var(--primary);
+            display: none;
+            /* Hidden on desktop */
+        }
+
+        /* Pulse Animation */
+        .pulse {
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% {
+                box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(13, 110, 253, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(13, 110, 253, 0);
+            }
+        }
+
+        /* --- Reveal Animation --- */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .float-call {
+                display: flex;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+
+            .hero-btns a {
+                width: 100%;
+                margin: 5px 0;
+                text-align: center;
+            }
+
+            .about-img {
+                min-height: 250px;
+            }
+        }
+
+        /* Lightbox */
+        #galleryModal .modal-body {
+            padding: 0;
+            background: transparent;
+        }
+
+        #galleryModal .modal-content {
+            background: transparent;
+            border: none;
+        }
+
+        #galleryModal .btn-close {
+            background-color: white;
+            position: absolute;
+            right: 0;
+            top: -30px;
+            opacity: 1;
+            z-index: 1056;
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="100">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar-example2">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-tools me-2"></i>SM Technology Goa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="quick-nav-wrapper">
+        <div class="container">
+            <a href="#ac-repair" class="quick-nav-item">AC Repair</a>
+            <a href="#fridge-repair" class="quick-nav-item">Refrigerator</a>
+            <a href="#tv-repair" class="quick-nav-item">TV Repair</a>
+            <a href="#microwave-repair" class="quick-nav-item">Microwave</a>
+            <a href="#washing-machine" class="quick-nav-item">Washing Machine</a>
+            <a href="#home-theatre" class="quick-nav-item">Home Theatre</a>
+        </div>
+    </div>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="hero-title">Best Home Appliance Repair Service in GOA</h1>
+                    <p class="hero-subtitle">AC | Refrigerator | TV | Microwave | Washing Machine | Home Theatre</p>
+                    <div class="hero-btns mt-4">
+                        <a href="tel:+917821862750" class="btn-primary-custom me-2">Call Now</a>
+                        <a href="https://wa.me/917821862750?text=Hello%20SM%20Technology,%20I%20need%20home%20appliance%20repair%20service%20in%20GOA.%20Please%20contact%20me."
+                            target="target_blank" class="btn-outline-custom">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row align-items-start">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="./sm-repair.webp" alt="Appliance Repair Technician" class="about-img" loading="lazy"
+                        width="800" height="600">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Reliable Appliance Repair Experts</h2>
+                    <p class="section-desc mb-0">SM Technology is a trusted and professional home appliance repair
+                        service provider in GOA. With years of hands-on experience, we specialize in diagnosing and
+                        repairing all major household appliances efficiently and affordably. We understand how important
+                        your appliances are for daily life, which is why we focus on fast response, same-day service,
+                        and long-lasting repair solutions.
+                        </br></br>
+                        Our team consists of trained and verified technicians who handle all out-of-warranty repairs
+                        using genuine spare parts. Whether it’s an AC not cooling, a refrigerator gas issue, or a
+                        washing machine breakdown, we ensure transparent pricing, expert workmanship, and complete
+                        customer satisfaction.
+                    </p>
+                    <div class="row g-3 mt-3">
+                        <div class="col-6"><i class="fas fa-check-circle text-primary me-2"></i> Verified Technicians
+                        </div>
+                        <div class="col-6"><i class="fas fa-check-circle text-primary me-2"></i> Fast Home Visit</div>
+                        <div class="col-6"><i class="fas fa-check-circle text-primary me-2"></i> Genuine Spares</div>
+                        <div class="col-6"><i class="fas fa-check-circle text-primary me-2"></i> Repair Warranty</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ac-repair" class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">AC Repair Service Centre in GOA</h2>
+                    <p class="section-desc">
+                        Is your air conditioner not cooling properly or making unusual noise? SM Technology provides
+                        expert AC repair services in GOA for both split and window ACs. Our technicians are equipped to
+                        handle everything from minor faults to major component replacements, ensuring efficient cooling
+                        and energy savings.
+                        <br><br>
+                        We offer quick diagnosis, professional servicing, and reliable repairs to keep your AC running
+                        smoothly even during peak summer.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">We Fix:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">Gas Refilling</div>
+                        <div class="service-point">Compressor Repair / Change</div>
+                        <div class="service-point">Cooling Not Proper</div>
+                        <div class="service-point">Water Leakage</div>
+                        <div class="service-point">Unusual Noise</div>
+                        <div class="service-point">PCB Repair</div>
+                        <div class="service-point">Fan Motor Issue</div>
+                        <div class="service-point">AC Not Turning On</div>
+                        <div class="service-point">Power Tripping Problem</div>
+                        <div class="service-point">Remote / Sensor Fault</div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Call for
+                            AC
+                            Repair – GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fridge-repair" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Refrigerator Repair Service in GOA</h2>
+                    <p class="section-desc">
+                        A malfunctioning refrigerator can lead to food spoilage and inconvenience. At SM Technology, we
+                        provide fast and reliable refrigerator repair services in GOA. Our technicians repair
+                        single-door, double-door, and side-by-side refrigerators of all major brands.
+                        <br><br>
+                        From cooling problems to gas leakage and compressor issues, we ensure accurate fault detection
+                        and long-lasting repair solutions.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">What We Repair:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">Gas Refilling</div>
+                        <div class="service-point">Compressor Change</div>
+                        <div class="service-point">Door Gasket Issue</div>
+                        <div class="service-point">Ice Formation Problem</div>
+                        <div class="service-point">Light / Sensor Fault</div>
+                        <div class="service-point">PCB Repair</div>
+                        <div class="service-point">Cooling Not Proper</div>
+                        <div class="service-point">Water Leakage</div>
+                        <div class="service-point">Unusual Noise</div>
+                        <div class="service-point">Power Not Turning On</div>
+                    </div>
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Call for
+                            Fridge Repair - GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tv-repair" class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">LED / Smart TV Repair in GOA</h2>
+                    <p class="section-desc">
+                        Facing display or sound issues with your LED or Smart TV? SM Technology offers professional TV
+                        repair services in GOA for LED, LCD, and Smart TVs. Our experts handle delicate components with
+                        care and provide cost-effective solutions without unnecessary replacements.
+                        <br><br>
+                        We repair both hardware and software-related TV issues to restore perfect picture and sound
+                        quality.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">TV Issues Resolved:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">No Display</div>
+                        <div class="service-point">Sound No Picture</div>
+                        <div class="service-point">Motherboard Repair</div>
+                        <div class="service-point">Panel Issue</div>
+                        <div class="service-point">HDMI/Ports</div>
+                        <div class="service-point">Wifi Issue</div>
+                        <div class="service-point">Screen Flickering</div>
+                        <div class="service-point">Power Not Turning On</div>
+                        <div class="service-point">Remote Not Working</div>
+                        <div class="service-point">Software / OS Problem</div>
+                    </div>
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Call for
+                            TV
+                            Repair - GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="microwave-repair" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Microwave Oven Repair in GOA</h2>
+                    <p class="section-desc">
+                        If your microwave oven is not heating, sparking, or completely dead, our technicians can fix it
+                        safely and efficiently. SM Technology provides expert microwave repair services in GOA for solo,
+                        grill, and convection models.
+                        <br><br>
+                        We ensure proper testing and safe repairs so your microwave works reliably again.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">Services Offered:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">Not Heating</div>
+                        <div class="service-point">Plate Not Rotating</div>
+                        <div class="service-point">Sparking Inside</div>
+                        <div class="service-point">Touchpad Issue</div>
+                        <div class="service-point">Magnetron Change</div>
+                        <div class="service-point">Dead Condition</div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Call for
+                            Microwave Service - GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="washing-machine" class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Washing Machine Repair in GOA</h2>
+                    <p class="section-desc">
+                        Is your washing machine not spinning, draining, or making loud noise? We repair all types of
+                        washing machines including semi-automatic, fully automatic, top load, and front load models. Our
+                        technicians diagnose the issue quickly and provide same-day repair solutions.
+                        <br><br>
+                        We focus on restoring smooth performance and extending the life of your washing machine.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">Common Repairs:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">Motor Repair</div>
+                        <div class="service-point">Drainage Issue</div>
+                        <div class="service-point">Drum Noise</div>
+                        <div class="service-point">PCB Error</div>
+                        <div class="service-point">Spin/Dryer Issue</div>
+                        <div class="service-point">Door Lock</div>
+                        <div class="service-point">Gas Refilling</div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Washing
+                            Machine Repair - GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="home-theatre" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title">Home Theatre Repair in GOA</h2>
+                    <p class="section-desc">
+                        No sound or distorted audio from your home theatre system? SM Technology provides professional
+                        home theatre and sound system repair services in GOA. We fix soundbars, amplifiers, subwoofers,
+                        and surround sound systems.
+                        <br><br>
+                        Our technicians ensure crystal-clear sound output and proper connectivity for an enhanced
+                        entertainment experience.
+                    </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h5 class="fw-bold mb-3">Audio Issues Fixed:</h5>
+                    <div class="service-list-grid">
+                        <div class="service-point">No Sound</div>
+                        <div class="service-point">Distorted Audio</div>
+                        <div class="service-point">Bluetooth Issue</div>
+                        <div class="service-point">Amplifier Fault</div>
+                        <div class="service-point">Subwoofer Issue</div>
+                        <div class="service-point">Wiring Problem</div>
+                        <div class="service-point">Audio Delay</div>
+                        <div class="service-point">Low Volume</div>
+                        <div class="service-point">Surround Sound Issue</div>
+                        <div class="service-point">Sound Cutting</div>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="tel:+917821862750" class="btn-primary-custom w-100" style="max-width: 400px;">Call for
+                            Audio Repair - GOA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <p>The preferred choice for thousands of households.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <i class="fas fa-user-cog feature-icon"></i>
+                        <h5>Trained Staff</h5>
+                        <p class="small text-muted mb-0">Certified experts with experience.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <i class="fas fa-clock feature-icon"></i>
+                        <h5>Same Day Service</h5>
+                        <p class="small text-muted mb-0">Quick response for urgent repairs.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <i class="fas fa-microchip feature-icon"></i>
+                        <h5>Genuine Spares</h5>
+                        <p class="small text-muted mb-0">Original parts for long life.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <i class="fas fa-tag feature-icon"></i>
+                        <h5>Fair Pricing</h5>
+                        <p class="small text-muted mb-0">Transparent costs, no hidden fees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Service Areas</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">Refrigerator Repair - Service
+                                    Areas</button></h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Calangute
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Anjuna Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Panaji Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Candolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Dona Paula
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Porvorim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Arpora Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Mapusa Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Taleigao Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Assagao Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Vasco Da Gama
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Bambolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Aldona Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Colva Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Siolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Margao Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Baga Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Old Goa Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Ponda Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Cavelossim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Benaulim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Majorda Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Varca Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Reis Magos
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Dabolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Verna Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Ribandar Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Quepem Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Agonda Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Saligao Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Tivim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Navelim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Morjim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Pernem Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service North Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service South Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Arambol Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Mormugao Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Canacona Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Bicholim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Colvale Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Bogmalo Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Canaconaa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Palolem Beach
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Vagator Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Curchorem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Nuvem Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Cuncolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Nuvem Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Cuncolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Chicalim Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Caranzalem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Sangolda Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Chimbel Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Nachinola
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Mardol Goa</span>
+                                    <span class="badge bg-secondary p-2">Refrigerator Repair Service Panjim Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">AC Repair - Service Areas</button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Calangute
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Candolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Arpora
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Assagao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Aldona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Margao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Ponda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Majorda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Dabolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Quepem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Tivim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Pernem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Arambol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Bicholim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Canaconaa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Curchorem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Cuncolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Sangolda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Mardol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Anjuna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Dona Paula
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Mapusa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Vasco Da
+                                        Gama Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Colva
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Baga
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Cavelossim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Varca
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Verna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Agonda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Navelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation North
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Mormugao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Colvale
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Palolem
+                                        Beach Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Chicalim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Chimbel
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Panjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Panaji
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Porvorim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Taleigao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Bambolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Siolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Old Goa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Benaulim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Reis Magos
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Ribandar
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Saligao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Morjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation South
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Canacona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Vagator
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Caranzalem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">AC Service Repair And Installation Nachinola
+                                        Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">LED - Smart TV Repair</button></h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Calangute Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Candolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Arpora
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Assagao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Aldona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Margao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Ponda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Majorda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Dabolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Quepem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Tivim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Pernem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Arambol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Bicholim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Canaconaa Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Curchorem Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Cuncolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Sangolda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Mardol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Anjuna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Dona
+                                        Paula Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Mapusa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Vasco Da
+                                        Gama Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Colva
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Baga
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Cavelossim Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Varca
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Verna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Agonda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Navelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation North
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Mormugao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Colvale
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Palolem
+                                        Beach Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Chicalim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Chimbel
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Panjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Panaji
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Porvorim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Taleigao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Bambolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Siolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Old Goa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Benaulim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Reis
+                                        Magos Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Ribandar
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Saligao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Morjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation South
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Canacona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation Vagator
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Caranzalem Goa</span>
+                                    <span class="badge bg-secondary p-2">LED - Smart TV Repair And Installation
+                                        Nachinola Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq4">Microwave Oven Repair</button></h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Calangute Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Candolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Arpora
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Assagao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Aldona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Margao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Ponda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Majorda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Dabolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Quepem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Tivim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Pernem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Arambol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Bicholim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Canaconaa Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Curchorem Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Cuncolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Sangolda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Mardol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Anjuna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Dona
+                                        Paula Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Mapusa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Vasco Da
+                                        Gama Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Colva
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Baga
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Cavelossim Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Varca
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Verna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Agonda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Navelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation North
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Mormugao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Colvale
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Palolem
+                                        Beach Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Chicalim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Chimbel
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Panjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Panaji
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Porvorim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Taleigao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Bambolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Siolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Old Goa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Benaulim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Reis
+                                        Magos Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Ribandar
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Saligao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Morjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation South
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Canacona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation Vagator
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Caranzalem Goa</span>
+                                    <span class="badge bg-secondary p-2">Microwave Oven Repair And Installation
+                                        Nachinola Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq5">Washing Machine Repair </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Calangute Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Candolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Arpora
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Assagao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Aldona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Margao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Ponda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Majorda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Dabolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Quepem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Tivim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Pernem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Arambol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Bicholim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Canaconaa Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Curchorem Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Cuncolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Sangolda Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Mardol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Anjuna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Dona
+                                        Paula Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Mapusa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Vasco
+                                        Da Gama Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Colva
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Baga
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Cavelossim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Varca
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Verna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Agonda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Navelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation North
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Mormugao Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Colvale
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Palolem
+                                        Beach Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Chicalim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Chimbel
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Panjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Panaji
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Porvorim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Taleigao Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Bambolim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Siolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Old Goa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Benaulim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Reis
+                                        Magos Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Ribandar Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Saligao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Morjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation South
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Canacona Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation Vagator
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Sanquelim Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Caranzalem Goa</span>
+                                    <span class="badge bg-secondary p-2">Washing Machine Repair And Installation
+                                        Nachinola Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq6">Home Theatre Repair</button></h2>
+                            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Calangute
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Candolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Arpora
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Assagao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Aldona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Margao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Ponda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Majorda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Dabolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Quepem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Tivim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Pernem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Arambol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Bicholim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Canaconaa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Curchorem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Cuncolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Sangolda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Mardol
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Anjuna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Dona Paula
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Mapusa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Vasco Da
+                                        Gama Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Colva
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Baga
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Cavelossim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Varca
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Verna
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Agonda
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Navelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation North
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Mormugao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Colvale
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Palolem
+                                        Beach Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Nuvem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Chicalim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Chimbel
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Panjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Panaji
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Porvorim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Taleigao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Bambolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Siolim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Old Goa
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Benaulim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Reis Magos
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Ribandar
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Saligao
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Morjim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation South
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Canacona
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Bogmalo
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Vagator
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Sanquelim
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Caranzalem
+                                        Goa</span>
+                                    <span class="badge bg-secondary p-2">Home Theatre Repair And Installation Nachinola
+                                        Goa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Work Gallery</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./ACTech.webp" alt="AC Repair"
+                            loading="lazy"></div>
+                </div>
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./fridge.webp" alt="Fridge Repair"
+                            loading="lazy"></div>
+                </div>
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./Washingmachine.webp"
+                            alt="Washing Machine Repair" loading="lazy"></div>
+                </div>
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./tvrepair.webp" alt="TV Repair"
+                            loading="lazy"></div>
+                </div>
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./Microwave.webp"
+                            alt="Microwave Repair" loading="lazy"></div>
+                </div>
+                <div class="col-md-4 col-6">
+                    <div class="gallery-item" onclick="openLightbox(this)"><img src="./HomeTheatre.webp"
+                            alt="Technician" loading="lazy"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Customer Reviews</h2>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-4 col-12">
+                                <div class="testimonial-card">
+                                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i></div>
+                                    <p class="fst-italic">"My AC stopped cooling in peak summer. The technician arrived
+                                        in 2 hours and fixed it. Professional service!"</p>
+                                    <h5 class="fw-bold mt-3">- Rahul S.</h5>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 d-none d-lg-block">
+                                <div class="testimonial-card">
+                                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star-half-alt"></i></div>
+                                    <p class="fst-italic">"Fixed my Washing Machine PCB board at a very reasonable
+                                        price. Honest and skilled team."</p>
+                                    <h5 class="fw-bold mt-3">- Priya M.</h5>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 d-none d-lg-block">
+                                <div class="testimonial-card">
+                                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i></div>
+                                    <p class="fst-italic">"Quick service for my LED TV. Picture quality is perfect now.
+                                        Highly recommended in GOA."</p>
+                                    <h5 class="fw-bold mt-3">- Amit K.</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light reveal-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Common Questions</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">What are your visiting
+                                    charges?</button></h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">We charge a nominal visiting fee for inspection. If you
+                                    proceed with the repair, this amount is adjusted in the final bill.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">Do you provide a warranty?</button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Yes, we provide a warranty of up to 3 months on repairs and
+                                    replaced parts, giving you peace of mind.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">How quickly will the technician
+                                    arrive?</button></h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">We aim for same-day service. Typically, a technician reaches
+                                    your location within 2-4 hours of booking.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal-section">
+        <div class="container">
+            <div class="row justify-content-center g-3">
+                <div class="col-md-6">
+                    <div class="hours-card">
+                        <h3><i class="far fa-clock"></i> Working Hours</h3>
+                        <p class="mb-0 fs-5">Mon - Sun: 09:00 AM - 09:00 PM</p>
+                        <p class="small">Open on Holidays</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="hours-card dark" style="background:var(--secondary);">
+                        <h3><i class="fas fa-bolt"></i> Emergency Support</h3>
+                        <p class="mb-0 fs-5">Available for Urgent Repairs</p>
+                        <p class="small">Contact us anytime</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-container ">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2927.413919980301!2d73.82226727364421!3d15.582614552284117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfebe57d0ecb29%3A0x141c9233dbee3fe6!2sS%20M%20Technology!5e1!3m2!1sen!2sin!4v1766948300798!5m2!1sen!2sin"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <section id="contact" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 text-center mb-4">
+                    <div class="contact-icon-wrapper"><i class="fas fa-briefcase"></i></div>
+                    <h5 class="fw-bold">SM Technology Goa</h5>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-4">
+                    <div class="contact-icon-wrapper"><i class="fas fa-phone-alt"></i></div>
+                    <h5 class="fw-bold">Phone</h5>
+                    <p><a href="tel:+917821862750" class="text-decoration-none text-dark">+91 7821862750</a></p>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-4">
+                    <div class="contact-icon-wrapper"><i class="fas fa-map-marker-alt"></i></div>
+                    <h5 class="fw-bold">Service Area</h5>
+                    <p class="text-muted">Mapusa, GOA</p>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-4">
+                    <div class="contact-icon-wrapper"><i class="fas fa-envelope"></i></div>
+                    <h5 class="fw-bold">Email</h5>
+                    <p class="text-muted">smtechnologygoa@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">© 2025 SM Technology Goa. All Rights Reserved. | Expert Appliance Repair in GOA.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917821862750?text=Hello%20SM%20Technology,%20I%20need%20home%20appliance%20repair%20service%20in%20GOA.%20Please%20contact%20me."
+        target="target_blank" class="float-btn float-wa" aria-label="WhatsApp Us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+917821862750" class="float-btn float-call pulse" aria-label="Call Now">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header border-0"><button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button></div>
+                <div class="modal-body p-0 text-center">
+                    <img src="" id="galleryImage" class="img-fluid rounded" alt="Gallery Fullscreen">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Intersection Observer
+        document.addEventListener("DOMContentLoaded", function () {
+            const observerOptions = { root: null, threshold: 0.1 };
+
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+
+                        // Lazy Load Map
+                        if (entry.target.classList.contains('map-container')) {
+                            const iframe = entry.target.querySelector('iframe');
+                            if (iframe && iframe.dataset.src) {
+                                iframe.src = iframe.dataset.src;
+                                iframe.removeAttribute('data-src');
+                            }
+                        }
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal-section, .map-container').forEach(el => observer.observe(el));
+        });
+
+        // Lightbox
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            const modalImg = document.getElementById('galleryImage');
+            if (img && modalImg) {
+                modalImg.src = img.src;
+                const myModal = new bootstrap.Modal(document.getElementById('galleryModal'));
+                myModal.show();
+            }
+        }
+
+        // Auto-close Offcanvas
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const offcanvasEl = document.getElementById('offcanvasNavbar');
+                const bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvasEl);
+                if (bsOffcanvas) bsOffcanvas.hide();
+            });
+        });
+    </script>
+</body>
+
+</html>
